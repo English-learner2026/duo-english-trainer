@@ -1,0 +1,9 @@
+{
+  "name": "DUO 英作文トレーニング",
+  "short_name": "DUO英作文",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f2f5f8",
+  "theme_color": "#173b5e",
+  "lang": "ja"
+}
